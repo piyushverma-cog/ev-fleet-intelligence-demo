@@ -1,0 +1,55 @@
+/* EV Fleet Intelligence — design tokens (light application theme). */
+:root {
+  --ev-bg: #F6F8FC;
+  --ev-surface: #FFFFFF;
+  --ev-surface-soft: #F9FAFC;
+  --ev-surface-sunk: #F1F4F9;
+
+  --ev-sidebar: #111827;
+  --ev-sidebar-hover: #1B2435;
+  --ev-sidebar-text: #CBD5E1;
+  --ev-sidebar-text-active: #FFFFFF;
+
+  --ev-primary: #5B5CF6;
+  --ev-primary-soft: #EEF0FF;
+  --ev-primary-border: #DDE1FF;
+
+  --ev-blue: #4F7FF0;
+  --ev-blue-soft: #EBF1FE;
+  --ev-green: #43A566;
+  --ev-green-soft: #EAF8EF;
+  --ev-orange: #E77A2D;
+  --ev-orange-soft: #FFF3E8;
+  --ev-red: #D85850;
+  --ev-red-soft: #FDEDEC;
+  --ev-purple: #9A62E8;
+  --ev-purple-soft: #F4EDFD;
+  --ev-teal: #43988E;
+  --ev-teal-soft: #E8F5F3;
+  --ev-slate: #64748B;
+  --ev-slate-soft: #EEF1F5;
+
+  /* provenance tags */
+  --ev-src-can: #4F7FF0;
+  --ev-src-gps: #43988E;
+  --ev-src-calc: #9A62E8;
+  --ev-src-na: #9AA4B2;
+
+  --ev-text: #172033;
+  --ev-text-muted: #697386;
+  --ev-text-faint: #9AA4B2;
+
+  --ev-border: #E4E9F1;
+  --ev-border-strong: #D7DEE9;
+
+  --ev-radius-panel: 12px;
+  --ev-radius-control: 9px;
+  --ev-shadow-card: 0 1px 2px rgba(23, 32, 51, 0.04), 0 1px 1px rgba(23, 32, 51, 0.03);
+  --ev-shadow-pop: 0 10px 30px rgba(15, 23, 42, 0.16);
+
+  --ev-gutter: 24px;
+  --ev-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ev-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ev-font-meta: 400 11.5px/1.4 var(--ev-font);
+  --ev-micro: 0.04em;
+}
